@@ -1,0 +1,3 @@
+**DNR excels** in providing** end-to-end process automation solutions** to the markets we serve, customising our proprietary software programs to plug the communication gap between our clients' plant and field operations and their ERP system to provide a complete overview of operations in real time.Adopting our totally integrated service delivery methodology, our qualified team of engineers work closely with our consultants and service delivery teams to ensure that our solutions are efficiently integrated with your existing infrastructure on time and within budget.
+
+**For more details visit:** [www.dnrps.com](http://www.dnrps.com/)
